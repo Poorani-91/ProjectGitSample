@@ -16,6 +16,23 @@ public class GitLearning {
 		System.out.println("Branch A start the work");
 		String data = "Test data verified" ;
 		System.out.println(data);
+
+		long b = 7887877;
+		
+		
+		if (b==565) {
+			
+			System.out.println("Condition True");
+			
+		}
+		
+		else {
+			System.out.println("Condition False");
+		}
+		
+		System.out.println("Poorani Work Done");
+
+		
 	}
 
 }
